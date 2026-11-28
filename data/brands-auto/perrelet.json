@@ -1,6 +1,6 @@
 {
   "brandId": "perrelet",
-  "generatedAt": "2026-11-28T05:16:48.520Z",
+  "generatedAt": "2026-11-28T19:33:00.630Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
     {
@@ -53,10 +53,10 @@
         "diver"
       ],
       "popular": false,
-      "summary_ja": "ペルレの型番3000。市場で6件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "ペルレの型番3000。市場で5件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Perrelet reference 3000, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 6,
+      "listingCount": 5,
       "lastSeen": "2026-11-28"
     },
     {
@@ -137,10 +137,10 @@
         "sport"
       ],
       "popular": false,
-      "summary_ja": "ペルレの型番1390。市場で3件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "ペルレの型番1390。市場で4件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Perrelet reference 1390, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 3,
+      "listingCount": 4,
       "lastSeen": "2026-11-28"
     },
     {
@@ -340,34 +340,6 @@
       "lastSeen": "2026-11-28"
     },
     {
-      "id": "ref-a5007",
-      "name_en": "A5007",
-      "name_ja": "チタニウム ハンズ A5007",
-      "reference": "A5007",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 200000,
-      "searchKeywordJa": "ペルレ A5007",
-      "searchKeywordEn": "Perrelet A5007",
-      "caseMaterial": "titanium",
-      "waterResistanceM": null,
-      "gender": "mens",
-      "releaseYear": null,
-      "tags": [
-        "lightweight"
-      ],
-      "popular": false,
-      "summary_ja": "ペルレの型番A5007。市場で2件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Perrelet reference A5007, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 2,
-      "lastSeen": "2026-11-28"
-    },
-    {
       "id": "ref-2390",
       "name_en": "2390",
       "name_ja": "ダブルローター 2390",
@@ -391,6 +363,34 @@
       "popular": false,
       "summary_ja": "ペルレの型番2390。市場で2件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Perrelet reference 2390, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 2,
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "ref-a5007",
+      "name_en": "A5007",
+      "name_ja": "チタニウム ハンズ A5007",
+      "reference": "A5007",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 200000,
+      "searchKeywordJa": "ペルレ A5007",
+      "searchKeywordEn": "Perrelet A5007",
+      "caseMaterial": "titanium",
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "lightweight"
+      ],
+      "popular": false,
+      "summary_ja": "ペルレの型番A5007。市場で2件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Perrelet reference A5007, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
       "lastSeen": "2026-11-28"
@@ -704,20 +704,20 @@
       "lastSeen": "2026-11-28"
     },
     {
-      "id": "ref-vcarn32300",
-      "name_en": "VCARN32300",
-      "name_ja": "VCARN32300",
-      "reference": "VCARN32300",
+      "id": "ref-2800",
+      "name_en": "2800",
+      "name_ja": "2800",
+      "reference": "2800",
       "collection_en": null,
       "collection_ja": null,
       "caseSizeMm": null,
       "movementType": null,
       "caliber": null,
       "listPriceJpy": null,
-      "priceFloorJpy": 364650,
-      "searchKeywordJa": "ペルレ VCARN32300",
-      "searchKeywordEn": "Perrelet VCARN32300",
-      "caseMaterial": "white-gold",
+      "priceFloorJpy": 200000,
+      "searchKeywordJa": "ペルレ 2800",
+      "searchKeywordEn": "Perrelet 2800",
+      "caseMaterial": null,
       "waterResistanceM": null,
       "gender": "unisex",
       "releaseYear": null,
@@ -725,8 +725,8 @@
         "sport"
       ],
       "popular": false,
-      "summary_ja": "ペルレの型番VCARN32300。市場で1件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Perrelet reference VCARN32300, currently offered by multiple sellers in Japan.",
+      "summary_ja": "ペルレの型番2800。市場で1件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Perrelet reference 2800, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 1,
       "lastSeen": "2026-11-28"
@@ -755,6 +755,34 @@
       "popular": false,
       "summary_ja": "ペルレの型番VCARO63F00。市場で1件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Perrelet reference VCARO63F00, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 1,
+      "lastSeen": "2026-11-28"
+    },
+    {
+      "id": "ref-vcarn32300",
+      "name_en": "VCARN32300",
+      "name_ja": "VCARN32300",
+      "reference": "VCARN32300",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": null,
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 364650,
+      "searchKeywordJa": "ペルレ VCARN32300",
+      "searchKeywordEn": "Perrelet VCARN32300",
+      "caseMaterial": "white-gold",
+      "waterResistanceM": null,
+      "gender": "unisex",
+      "releaseYear": null,
+      "tags": [
+        "sport"
+      ],
+      "popular": false,
+      "summary_ja": "ペルレの型番VCARN32300。市場で1件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Perrelet reference VCARN32300, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 1,
       "lastSeen": "2026-11-28"
@@ -1038,34 +1066,6 @@
       "source": "auto",
       "listingCount": 1,
       "lastSeen": "2026-11-28"
-    },
-    {
-      "id": "ref-2800",
-      "name_en": "2800",
-      "name_ja": "2800",
-      "reference": "2800",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": null,
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 200000,
-      "searchKeywordJa": "ペルレ 2800",
-      "searchKeywordEn": "Perrelet 2800",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "unisex",
-      "releaseYear": null,
-      "tags": [
-        "sport"
-      ],
-      "popular": false,
-      "summary_ja": "ペルレの型番2800。市場で1件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Perrelet reference 2800, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 0,
-      "lastSeen": "2026-11-27"
     },
     {
       "id": "ref-ps5344",
