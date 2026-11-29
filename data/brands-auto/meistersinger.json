@@ -1,8 +1,36 @@
 {
   "brandId": "meistersinger",
-  "generatedAt": "2026-11-29T03:46:22.870Z",
+  "generatedAt": "2026-11-29T19:23:15.015Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
+    {
+      "id": "ref-10000pt",
+      "name_en": "10000PT",
+      "name_ja": "ノベルティー パンゲア 10000PT",
+      "reference": "10000PT",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": 38,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 303875,
+      "searchKeywordJa": "マイスタージンガー 10000PT",
+      "searchKeywordEn": "MeisterSinger 10000PT",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "unisex",
+      "releaseYear": null,
+      "tags": [
+        "limited-edition"
+      ],
+      "popular": false,
+      "summary_ja": "マイスタージンガーの型番10000PT。市場で70件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "MeisterSinger reference 10000PT, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 70,
+      "lastSeen": "2026-11-29"
+    },
     {
       "id": "ref-pmn9908av",
       "name_en": "PMN9908AV",
@@ -25,10 +53,10 @@
         "limited-edition"
       ],
       "popular": false,
-      "summary_ja": "マイスタージンガーの型番PMN9908AV。市場で18件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "マイスタージンガーの型番PMN9908AV。市場で17件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "MeisterSinger reference PMN9908AV, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 18,
+      "listingCount": 17,
       "lastSeen": "2026-11-29"
     },
     {
@@ -109,10 +137,38 @@
         "limited-edition"
       ],
       "popular": false,
-      "summary_ja": "マイスタージンガーの型番BM9908。市場で13件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "マイスタージンガーの型番BM9908。市場で12件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "MeisterSinger reference BM9908, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 13,
+      "listingCount": 12,
+      "lastSeen": "2026-11-29"
+    },
+    {
+      "id": "ref-sbm9902b",
+      "name_en": "S-BM9902B",
+      "name_ja": "ナンバースリー スペシャルナンバースリー S-BM9902B",
+      "reference": "S-BM9902B",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": 38,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 199750,
+      "searchKeywordJa": "マイスタージンガー S-BM9902B",
+      "searchKeywordEn": "MeisterSinger S-BM9902B",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "limited-edition"
+      ],
+      "popular": false,
+      "summary_ja": "マイスタージンガーの型番S-BM9902B。市場で10件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "MeisterSinger reference S-BM9902B, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 10,
       "lastSeen": "2026-11-29"
     },
     {
@@ -141,34 +197,6 @@
       "summary_en": "MeisterSinger reference ED-KSGD-AS2025, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 10,
-      "lastSeen": "2026-11-29"
-    },
-    {
-      "id": "ref-sbm9902b",
-      "name_en": "S-BM9902B",
-      "name_ja": "ナンバースリー スペシャルナンバースリー S-BM9902B",
-      "reference": "S-BM9902B",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": 38,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 199750,
-      "searchKeywordJa": "マイスタージンガー S-BM9902B",
-      "searchKeywordEn": "MeisterSinger S-BM9902B",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "mens",
-      "releaseYear": null,
-      "tags": [
-        "limited-edition"
-      ],
-      "popular": false,
-      "summary_ja": "マイスタージンガーの型番S-BM9902B。市場で9件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "MeisterSinger reference S-BM9902B, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 9,
       "lastSeen": "2026-11-29"
     },
     {
@@ -508,6 +536,34 @@
       "lastSeen": "2026-11-29"
     },
     {
+      "id": "ref-refedksodas2025",
+      "name_en": "REF.ED-KSOD-AS2025",
+      "name_ja": "REF.ED-KSOD-AS2025",
+      "reference": "REF.ED-KSOD-AS2025",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 639540,
+      "searchKeywordJa": "マイスタージンガー REF.ED-KSOD-AS2025",
+      "searchKeywordEn": "MeisterSinger REF.ED-KSOD-AS2025",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "unisex",
+      "releaseYear": null,
+      "tags": [
+        "limited-edition"
+      ],
+      "popular": false,
+      "summary_ja": "マイスタージンガーの型番REF.ED-KSOD-AS2025。市場で1件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "MeisterSinger reference REF.ED-KSOD-AS2025, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 1,
+      "lastSeen": "2026-11-29"
+    },
+    {
       "id": "ref-sam1018",
       "name_en": "S-AM1018",
       "name_ja": "S-AM1018",
@@ -562,34 +618,6 @@
       "source": "auto",
       "listingCount": 1,
       "lastSeen": "2026-11-29"
-    },
-    {
-      "id": "ref-10000pt",
-      "name_en": "10000PT",
-      "name_ja": "ノベルティー パンゲア 10000PT",
-      "reference": "10000PT",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": 38,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 303875,
-      "searchKeywordJa": "マイスタージンガー 10000PT",
-      "searchKeywordEn": "MeisterSinger 10000PT",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "unisex",
-      "releaseYear": null,
-      "tags": [
-        "limited-edition"
-      ],
-      "popular": false,
-      "summary_ja": "マイスタージンガーの型番10000PT。市場で69件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "MeisterSinger reference 10000PT, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 0,
-      "lastSeen": "2026-11-25"
     },
     {
       "id": "ref-2007ed07a",
