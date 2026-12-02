@@ -1,6 +1,6 @@
 {
   "brandId": "bovet",
-  "generatedAt": "2026-12-01T10:18:22.643Z",
+  "generatedAt": "2026-12-02T07:12:13.970Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
     {
@@ -29,7 +29,7 @@
       "summary_en": "Bovet reference 2210416, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 3,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-d4010",
@@ -57,7 +57,7 @@
       "summary_en": "Bovet reference D401.0, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 3,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-sp0449gomaba",
@@ -86,7 +86,7 @@
       "summary_en": "Bovet reference SP0449-GOMA-BA, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-sp0189go",
@@ -114,7 +114,7 @@
       "summary_en": "Bovet reference SP0189-GO, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-nts0016",
@@ -142,7 +142,7 @@
       "summary_en": "Bovet reference NTS0016, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-sp0469",
@@ -170,35 +170,7 @@
       "summary_en": "Bovet reference SP0469, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 1,
-      "lastSeen": "2026-12-01"
-    },
-    {
-      "id": "ref-nts008660rombfl",
-      "name_en": "NTS0086/60/ROM-BFL",
-      "name_ja": "NTS0086/60/ROM-BFL",
-      "reference": "NTS0086/60/ROM-BFL",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": null,
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 2844950,
-      "searchKeywordJa": "ボヴェ NTS0086/60/ROM-BFL",
-      "searchKeywordEn": "Bovet NTS0086/60/ROM-BFL",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "mens",
-      "releaseYear": null,
-      "tags": [
-        "sport"
-      ],
-      "popular": false,
-      "summary_ja": "ボヴェの型番NTS0086/60/ROM-BFL。市場で1件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Bovet reference NTS0086/60/ROM-BFL, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 1,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-nts0058",
@@ -226,7 +198,35 @@
       "summary_en": "Bovet reference NTS0058, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 1,
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
+    },
+    {
+      "id": "ref-nts008660rombfl",
+      "name_en": "NTS0086/60/ROM-BFL",
+      "name_ja": "NTS0086/60/ROM-BFL",
+      "reference": "NTS0086/60/ROM-BFL",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": null,
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 2844950,
+      "searchKeywordJa": "ボヴェ NTS0086/60/ROM-BFL",
+      "searchKeywordEn": "Bovet NTS0086/60/ROM-BFL",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "sport"
+      ],
+      "popular": false,
+      "summary_ja": "ボヴェの型番NTS0086/60/ROM-BFL。市場で1件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Bovet reference NTS0086/60/ROM-BFL, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 1,
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "ref-nts0054",
