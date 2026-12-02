@@ -1,6 +1,6 @@
 {
   "brandId": "van-cleef-arpels",
-  "generatedAt": "2026-12-02T09:36:19.483Z",
+  "generatedAt": "2026-12-02T19:30:37.510Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
     {
@@ -228,34 +228,6 @@
       "lastSeen": "2026-12-02"
     },
     {
-      "id": "ref-vcar029a00",
-      "name_en": "VCAR029A00",
-      "name_ja": "ヴァンクリーフ アーペル VCAR029A00",
-      "reference": "VCAR029A00",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": 25.5,
-      "movementType": "quartz",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 770780,
-      "searchKeywordJa": "ヴァン クリーフ&アーペル VCAR029A00",
-      "searchKeywordEn": "Van Cleef & Arpels VCAR029A00",
-      "caseMaterial": "white-gold",
-      "waterResistanceM": null,
-      "gender": "ladies",
-      "releaseYear": null,
-      "tags": [
-        "sport"
-      ],
-      "popular": false,
-      "summary_ja": "ヴァン クリーフ&アーペルの型番VCAR029A00。市場で2件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Van Cleef & Arpels reference VCAR029A00, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 2,
-      "lastSeen": "2026-12-02"
-    },
-    {
       "id": "ref-vcaro8sf00hh1",
       "name_en": "VCARO8SF00/HH1",
       "name_ja": "ヴァンクリーフ アーペルズ VCARO8SF00/HH1",
@@ -279,6 +251,34 @@
       "popular": false,
       "summary_ja": "ヴァン クリーフ&アーペルの型番VCARO8SF00/HH1。市場で2件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Van Cleef & Arpels reference VCARO8SF00/HH1, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 2,
+      "lastSeen": "2026-12-02"
+    },
+    {
+      "id": "ref-vcar029a00",
+      "name_en": "VCAR029A00",
+      "name_ja": "ヴァンクリーフ アーペル VCAR029A00",
+      "reference": "VCAR029A00",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": 25.5,
+      "movementType": "quartz",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 770780,
+      "searchKeywordJa": "ヴァン クリーフ&アーペル VCAR029A00",
+      "searchKeywordEn": "Van Cleef & Arpels VCAR029A00",
+      "caseMaterial": "white-gold",
+      "waterResistanceM": null,
+      "gender": "ladies",
+      "releaseYear": null,
+      "tags": [
+        "sport"
+      ],
+      "popular": false,
+      "summary_ja": "ヴァン クリーフ&アーペルの型番VCAR029A00。市場で2件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Van Cleef & Arpels reference VCAR029A00, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
       "lastSeen": "2026-12-02"
@@ -587,34 +587,6 @@
       "popular": false,
       "summary_ja": "ヴァン クリーフ&アーペルの型番522363。市場で1件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Van Cleef & Arpels reference 522363, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 1,
-      "lastSeen": "2026-12-02"
-    },
-    {
-      "id": "ref-522363t5",
-      "name_en": "522363T5",
-      "name_ja": "522363T5",
-      "reference": "522363T5",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": "quartz",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 400000,
-      "searchKeywordJa": "ヴァン クリーフ&アーペル 522363T5",
-      "searchKeywordEn": "Van Cleef & Arpels 522363T5",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "ladies",
-      "releaseYear": null,
-      "tags": [
-        "sport"
-      ],
-      "popular": false,
-      "summary_ja": "ヴァン クリーフ&アーペルの型番522363T5。市場で1件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Van Cleef & Arpels reference 522363T5, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 1,
       "lastSeen": "2026-12-02"
@@ -1149,6 +1121,34 @@
       "summary_en": "Van Cleef & Arpels reference VCARO8T500, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 1,
+      "lastSeen": "2026-12-02"
+    },
+    {
+      "id": "ref-522363t5",
+      "name_en": "522363T5",
+      "name_ja": "522363T5",
+      "reference": "522363T5",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": "quartz",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 400000,
+      "searchKeywordJa": "ヴァン クリーフ&アーペル 522363T5",
+      "searchKeywordEn": "Van Cleef & Arpels 522363T5",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "ladies",
+      "releaseYear": null,
+      "tags": [
+        "sport"
+      ],
+      "popular": false,
+      "summary_ja": "ヴァン クリーフ&アーペルの型番522363T5。市場で1件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Van Cleef & Arpels reference 522363T5, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 0,
       "lastSeen": "2026-12-02"
     },
     {

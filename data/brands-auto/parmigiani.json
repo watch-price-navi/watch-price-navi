@@ -1,8 +1,36 @@
 {
   "brandId": "parmigiani",
-  "generatedAt": "2026-12-02T08:50:58.148Z",
+  "generatedAt": "2026-12-02T18:45:30.511Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
+    {
+      "id": "ref-30000",
+      "name_en": "30000",
+      "name_ja": "トンダ 30000",
+      "reference": "30000",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": null,
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 1200000,
+      "searchKeywordJa": "パルミジャーニ・フルリエ 30000",
+      "searchKeywordEn": "Parmigiani Fleurier 30000",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "unisex",
+      "releaseYear": null,
+      "tags": [
+        "skeleton"
+      ],
+      "popular": false,
+      "summary_ja": "パルミジャーニ・フルリエの型番30000。市場で12件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Parmigiani Fleurier reference 30000, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 12,
+      "lastSeen": "2026-12-02"
+    },
     {
       "id": "ref-b00182",
       "name_en": "B00182",
@@ -195,6 +223,34 @@
       "popular": false,
       "summary_ja": "パルミジャーニ・フルリエの型番PFC288-1062500-HA14。市場で3件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Parmigiani Fleurier reference PFC288-1062500-HA14, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 3,
+      "lastSeen": "2026-12-02"
+    },
+    {
+      "id": "ref-refpfc9060000210",
+      "name_en": "REF.PFC906-0000210",
+      "name_ja": "トンダグラフ パルミジャーニ REF.PFC906-0000210",
+      "reference": "REF.PFC906-0000210",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": null,
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 1856400,
+      "searchKeywordJa": "パルミジャーニ・フルリエ REF.PFC906-0000210",
+      "searchKeywordEn": "Parmigiani Fleurier REF.PFC906-0000210",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "limited-edition"
+      ],
+      "popular": false,
+      "summary_ja": "パルミジャーニ・フルリエの型番REF.PFC906-0000210。市場で3件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Parmigiani Fleurier reference REF.PFC906-0000210, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 3,
       "lastSeen": "2026-12-02"
@@ -789,35 +845,6 @@
       "source": "auto",
       "listingCount": 0,
       "lastSeen": "2026-11-12"
-    },
-    {
-      "id": "ref-30000",
-      "name_en": "30000",
-      "name_ja": "トンダ 30000",
-      "reference": "30000",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": null,
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 1200000,
-      "searchKeywordJa": "パルミジャーニ・フルリエ 30000",
-      "searchKeywordEn": "Parmigiani Fleurier 30000",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "unisex",
-      "releaseYear": null,
-      "tags": [
-        "chronograph",
-        "skeleton"
-      ],
-      "popular": false,
-      "summary_ja": "パルミジャーニ・フルリエの型番30000。市場で14件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Parmigiani Fleurier reference 30000, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 0,
-      "lastSeen": "2026-11-11"
     },
     {
       "id": "ref-pf002767",

@@ -1,6 +1,6 @@
 {
   "brandId": "perrelet",
-  "generatedAt": "2026-12-02T08:55:00.214Z",
+  "generatedAt": "2026-12-02T18:49:31.910Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
     {
@@ -126,7 +126,7 @@
       "movementType": "automatic",
       "caliber": null,
       "listPriceJpy": null,
-      "priceFloorJpy": 484330,
+      "priceFloorJpy": 469370,
       "searchKeywordJa": "ペルレ A1075/1",
       "searchKeywordEn": "Perrelet A1075/1",
       "caseMaterial": null,
@@ -312,34 +312,6 @@
       "lastSeen": "2026-12-02"
     },
     {
-      "id": "ref-a2046",
-      "name_en": "A2046",
-      "name_ja": "タービン レディ A2046",
-      "reference": "A2046",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 200000,
-      "searchKeywordJa": "ペルレ A2046",
-      "searchKeywordEn": "Perrelet A2046",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "ladies",
-      "releaseYear": null,
-      "tags": [
-        "sport"
-      ],
-      "popular": false,
-      "summary_ja": "ペルレの型番A2046。市場で2件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Perrelet reference A2046, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 2,
-      "lastSeen": "2026-12-02"
-    },
-    {
       "id": "ref-a1047",
       "name_en": "A1047",
       "name_ja": "タービン A1047",
@@ -434,7 +406,7 @@
       "movementType": "automatic",
       "caliber": null,
       "listPriceJpy": null,
-      "priceFloorJpy": 327063,
+      "priceFloorJpy": 316965,
       "searchKeywordJa": "ペルレ A1085",
       "searchKeywordEn": "Perrelet A1085",
       "caseMaterial": null,
@@ -505,6 +477,34 @@
       "summary_en": "Perrelet reference VCARN33052, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
+      "lastSeen": "2026-12-02"
+    },
+    {
+      "id": "ref-a2046",
+      "name_en": "A2046",
+      "name_ja": "A2046",
+      "reference": "A2046",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 200000,
+      "searchKeywordJa": "ペルレ A2046",
+      "searchKeywordEn": "Perrelet A2046",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "ladies",
+      "releaseYear": null,
+      "tags": [
+        "sport"
+      ],
+      "popular": false,
+      "summary_ja": "ペルレの型番A2046。市場で1件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Perrelet reference A2046, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 1,
       "lastSeen": "2026-12-02"
     },
     {
