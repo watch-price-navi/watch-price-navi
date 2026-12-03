@@ -1,6 +1,6 @@
 {
   "brandId": "richard-mille",
-  "generatedAt": "2026-12-03T13:46:24.283Z",
+  "generatedAt": "2026-12-03T23:10:52.420Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
     {
@@ -26,10 +26,40 @@
         "lightweight"
       ],
       "popular": false,
-      "summary_ja": "リシャール・ミルの型番RM11-03FQ。市場で34件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "リシャール・ミルの型番RM11-03FQ。市場で35件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Richard Mille reference RM11-03FQ, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 34,
+      "listingCount": 35,
+      "lastSeen": "2026-12-03"
+    },
+    {
+      "id": "ref-rm1103",
+      "name_en": "RM11-03",
+      "name_ja": "アラビア チタンセラミック RM11-03",
+      "reference": "RM11-03",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": 50,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 46189000,
+      "searchKeywordJa": "リシャール・ミル RM11-03",
+      "searchKeywordEn": "Richard Mille RM11-03",
+      "caseMaterial": "titanium",
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "chronograph",
+        "limited-edition",
+        "lightweight"
+      ],
+      "popular": false,
+      "summary_ja": "リシャール・ミルの型番RM11-03。市場で19件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Richard Mille reference RM11-03, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 19,
       "lastSeen": "2026-12-03"
     },
     {
@@ -58,36 +88,6 @@
       "summary_en": "Richard Mille reference RM11-04CA, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 19,
-      "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "ref-rm1103",
-      "name_en": "RM11-03",
-      "name_ja": "アラビア チタンセラミック RM11-03",
-      "reference": "RM11-03",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": 50,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 46189000,
-      "searchKeywordJa": "リシャール・ミル RM11-03",
-      "searchKeywordEn": "Richard Mille RM11-03",
-      "caseMaterial": "titanium",
-      "waterResistanceM": null,
-      "gender": "mens",
-      "releaseYear": null,
-      "tags": [
-        "chronograph",
-        "limited-edition",
-        "lightweight"
-      ],
-      "popular": false,
-      "summary_ja": "リシャール・ミルの型番RM11-03。市場で18件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Richard Mille reference RM11-03, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 18,
       "lastSeen": "2026-12-03"
     },
     {
@@ -253,10 +253,10 @@
         "sport"
       ],
       "popular": false,
-      "summary_ja": "リシャール・ミルの型番RM61-01-AO-CA-TZP。市場で13件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "リシャール・ミルの型番RM61-01-AO-CA-TZP。市場で14件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Richard Mille reference RM61-01-AO-CA-TZP, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 13,
+      "listingCount": 14,
       "lastSeen": "2026-12-03"
     },
     {
@@ -282,8 +282,37 @@
         "lightweight"
       ],
       "popular": false,
-      "summary_ja": "リシャール・ミルの型番RM74-01。市場で13件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "リシャール・ミルの型番RM74-01。市場で14件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Richard Mille reference RM74-01, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 14,
+      "lastSeen": "2026-12-03"
+    },
+    {
+      "id": "ref-rm3001ti",
+      "name_en": "RM30-01.TI",
+      "name_ja": "オートマティック デクラッチャブル RM30-01.TI",
+      "reference": "RM30-01.TI",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": 49,
+      "movementType": "automatic",
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 47430000,
+      "searchKeywordJa": "リシャール・ミル RM30-01.TI",
+      "searchKeywordEn": "Richard Mille RM30-01.TI",
+      "caseMaterial": "titanium",
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "power-reserve",
+        "lightweight"
+      ],
+      "popular": false,
+      "summary_ja": "リシャール・ミルの型番RM30-01.TI。市場で13件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Richard Mille reference RM30-01.TI, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 13,
       "lastSeen": "2026-12-03"
@@ -312,35 +341,6 @@
       "popular": false,
       "summary_ja": "リシャール・ミルの型番RM30-01.CA-TZP。市場で12件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Richard Mille reference RM30-01.CA-TZP, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 12,
-      "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "ref-rm3001ti",
-      "name_en": "RM30-01.TI",
-      "name_ja": "オートマティック デクラッチャブル RM30-01.TI",
-      "reference": "RM30-01.TI",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": 49,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 47430000,
-      "searchKeywordJa": "リシャール・ミル RM30-01.TI",
-      "searchKeywordEn": "Richard Mille RM30-01.TI",
-      "caseMaterial": "titanium",
-      "waterResistanceM": null,
-      "gender": "mens",
-      "releaseYear": null,
-      "tags": [
-        "power-reserve",
-        "lightweight"
-      ],
-      "popular": false,
-      "summary_ja": "リシャール・ミルの型番RM30-01.TI。市場で12件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Richard Mille reference RM30-01.TI, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 12,
       "lastSeen": "2026-12-03"

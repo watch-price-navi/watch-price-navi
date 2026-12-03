@@ -1,6 +1,6 @@
 {
   "brandId": "carl-f-bucherer",
-  "generatedAt": "2026-12-03T12:06:17.175Z",
+  "generatedAt": "2026-12-03T21:30:15.956Z",
   "note": "出品データから自動生成されたモデル。data/brands/ の人手カタログを補完します。過去に確認した型番は出品が途切れても残します。",
   "models": [
     {
@@ -27,10 +27,10 @@
         "vintage-reissue"
       ],
       "popular": false,
-      "summary_ja": "カール F. ブヘラの型番30000。市場で10件の出品が確認された、実際に流通しているモデルです。",
+      "summary_ja": "カール F. ブヘラの型番30000。市場で9件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Carl F. Bucherer reference 30000, currently offered by multiple sellers in Japan.",
       "source": "auto",
-      "listingCount": 10,
+      "listingCount": 9,
       "lastSeen": "2026-12-03"
     },
     {
@@ -122,29 +122,29 @@
       "lastSeen": "2026-12-03"
     },
     {
-      "id": "ref-0010632235321",
-      "name_en": "00.10632.23.53.21",
-      "name_ja": "パトラビ スキューバテック 00.10632.23.53.21",
-      "reference": "00.10632.23.53.21",
+      "id": "ref-1063223",
+      "name_en": "10632.23",
+      "name_ja": "パトラビ スキューバテック 10632.23",
+      "reference": "10632.23",
       "collection_en": null,
       "collection_ja": null,
       "caseSizeMm": null,
-      "movementType": null,
+      "movementType": "automatic",
       "caliber": null,
       "listPriceJpy": null,
-      "priceFloorJpy": 410550,
-      "searchKeywordJa": "カール F. ブヘラ 00.10632.23.53.21",
-      "searchKeywordEn": "Carl F. Bucherer 00.10632.23.53.21",
+      "priceFloorJpy": 406300,
+      "searchKeywordJa": "カール F. ブヘラ 10632.23",
+      "searchKeywordEn": "Carl F. Bucherer 10632.23",
       "caseMaterial": null,
       "waterResistanceM": null,
-      "gender": "mens",
+      "gender": "unisex",
       "releaseYear": null,
       "tags": [
         "sport"
       ],
       "popular": false,
-      "summary_ja": "カール F. ブヘラの型番00.10632.23.53.21。市場で3件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Carl F. Bucherer reference 00.10632.23.53.21, currently offered by multiple sellers in Japan.",
+      "summary_ja": "カール F. ブヘラの型番10632.23。市場で3件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Carl F. Bucherer reference 10632.23, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 3,
       "lastSeen": "2026-12-03"
@@ -173,34 +173,6 @@
       "popular": false,
       "summary_ja": "カール F. ブヘラの型番00.10632.23.33.99。市場で3件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Carl F. Bucherer reference 00.10632.23.33.99, currently offered by multiple sellers in Japan.",
-      "source": "auto",
-      "listingCount": 3,
-      "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "ref-1063223",
-      "name_en": "10632.23",
-      "name_ja": "パトラビ スキューバテック 10632.23",
-      "reference": "10632.23",
-      "collection_en": null,
-      "collection_ja": null,
-      "caseSizeMm": null,
-      "movementType": "automatic",
-      "caliber": null,
-      "listPriceJpy": null,
-      "priceFloorJpy": 406300,
-      "searchKeywordJa": "カール F. ブヘラ 10632.23",
-      "searchKeywordEn": "Carl F. Bucherer 10632.23",
-      "caseMaterial": null,
-      "waterResistanceM": null,
-      "gender": "unisex",
-      "releaseYear": null,
-      "tags": [
-        "sport"
-      ],
-      "popular": false,
-      "summary_ja": "カール F. ブヘラの型番10632.23。市場で3件の出品が確認された、実際に流通しているモデルです。",
-      "summary_en": "Carl F. Bucherer reference 10632.23, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 3,
       "lastSeen": "2026-12-03"
@@ -626,6 +598,34 @@
       "popular": false,
       "summary_ja": "カール F. ブヘラの型番00.10803.08.12.22。市場で2件の出品が確認された、実際に流通しているモデルです。",
       "summary_en": "Carl F. Bucherer reference 00.10803.08.12.22, currently offered by multiple sellers in Japan.",
+      "source": "auto",
+      "listingCount": 2,
+      "lastSeen": "2026-12-03"
+    },
+    {
+      "id": "ref-0010632235321",
+      "name_en": "00.10632.23.53.21",
+      "name_ja": "パトラビ スキューバテック 00.10632.23.53.21",
+      "reference": "00.10632.23.53.21",
+      "collection_en": null,
+      "collection_ja": null,
+      "caseSizeMm": null,
+      "movementType": null,
+      "caliber": null,
+      "listPriceJpy": null,
+      "priceFloorJpy": 410550,
+      "searchKeywordJa": "カール F. ブヘラ 00.10632.23.53.21",
+      "searchKeywordEn": "Carl F. Bucherer 00.10632.23.53.21",
+      "caseMaterial": null,
+      "waterResistanceM": null,
+      "gender": "mens",
+      "releaseYear": null,
+      "tags": [
+        "sport"
+      ],
+      "popular": false,
+      "summary_ja": "カール F. ブヘラの型番00.10632.23.53.21。市場で2件の出品が確認された、実際に流通しているモデルです。",
+      "summary_en": "Carl F. Bucherer reference 00.10632.23.53.21, currently offered by multiple sellers in Japan.",
       "source": "auto",
       "listingCount": 2,
       "lastSeen": "2026-12-03"
